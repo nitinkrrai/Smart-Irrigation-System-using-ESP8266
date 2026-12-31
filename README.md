@@ -43,7 +43,3 @@ Pump power is switched through the relay's `COM` and `NO` screw terminals (100% 
 * **Corrupted flash / boot loops:** Perform a full chip erase (`esptool --port <PORT> erase_flash` or WebSerial ESPTool) before re-uploading.
 * **Relay stays stuck ON:** Confirm `RELAY_PIN` uses the `INPUT` (high-impedance) release state rather than driving `3.3V` `HIGH`.
 * **Wi-Fi station tests not associating:** Verify the SSID is on a 2.4 GHz band, check for trailing spaces or WPA3-only restrictions, and test against a 2.4 GHz hotspot.
-
-## License
-
-MIT License — see [LICENSE](LICENSE).
